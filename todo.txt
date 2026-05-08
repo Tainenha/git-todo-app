@@ -2,3 +2,4 @@
 - Learn Spring Boot
 - Build JWT Authentication
 -Learn
+- Build chat application
