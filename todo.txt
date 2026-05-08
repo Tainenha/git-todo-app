@@ -1,3 +1,4 @@
-- Learn Git Advanced
+- Learn Git Basics and Advanced
 - Learn Spring Boot
 - Build JWT Authentication
+-Learn
